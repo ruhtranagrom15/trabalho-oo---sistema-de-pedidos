@@ -1,0 +1,36 @@
+--- 1. CADASTRAR CLIENTE (POST /api/clientes) ---
+{
+  "nome": "Professor Avaliador",
+  "cpf": "111.222.333-44",
+  "email": "prof@faculdade.com"
+}
+
+--- 2. CADASTRAR PRODUTO 1 (POST /api/produtos) ---
+{
+  "nome": "Notebook",
+  "preco": 3000.0,
+  "descricao": "Core i7"
+}
+
+--- 3. CADASTRAR PRODUTO 2 (POST /api/produtos) ---
+{
+  "nome": "Mouse",
+  "preco": 50.0,
+  "descricao": "Sem fio"
+}
+
+--- 4. FAZER PEDIDO (POST /api/pedidos) ---
+{
+  "cliente": { "id": 1 },
+  "produtos": [
+    { "id": 1 },
+    { "id": 2 }
+  ]
+}
+
+
+
+
+
+
+

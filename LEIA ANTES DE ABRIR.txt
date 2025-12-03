@@ -1,0 +1,9 @@
+Obs:
+-Usar no VSCODE
+-Baixar as extensões:
+ # Extension Pack for Java
+ # Spring Boot Extension Pack
+
+-O link da API:
+
+http://localhost:8081/swagger-ui/index.html
